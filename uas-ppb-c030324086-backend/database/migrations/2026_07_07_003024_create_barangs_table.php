@@ -17,6 +17,7 @@ return new class extends Migration
             $table->unsignedInteger("harga_barang");
             $table->unsignedInteger("stok_barang");
             $table->text("deskripsi_barang");
+            $table->string("image");
             $table->timestamps();
         });
     }

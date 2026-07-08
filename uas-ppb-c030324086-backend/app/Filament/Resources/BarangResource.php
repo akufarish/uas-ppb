@@ -32,7 +32,7 @@ class BarangResource extends Resource
                     ->numeric(),
                 Forms\Components\FileUpload::make('image')
                     ->image() 
-                    ->directory('barang-images') 
+                    ->directory('barang') 
                     ->maxSize(2048) 
                     ->columnSpanFull(),
                 Forms\Components\Textarea::make('deskripsi_barang')

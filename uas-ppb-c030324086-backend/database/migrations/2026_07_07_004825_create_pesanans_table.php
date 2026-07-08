@@ -19,7 +19,7 @@ return new class extends Migration
             $table->foreignId("barang_id")->constrained(
                 table:"barangs"
             );
-            $table->string("nama_lengkap");
+            $table->string("nama");
             $table->string("email");
             $table->char("no_telp", 12);
             $table->string("alamat");

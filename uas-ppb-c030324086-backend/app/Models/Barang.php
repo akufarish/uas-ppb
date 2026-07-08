@@ -11,6 +11,6 @@ use Illuminate\Database\Eloquent\Model;
 class Barang extends Model
 {   
     public function getImageAttribute($value) {
-        return $value ? "storage/barang/" . $value : null;
+        return $value ? "storage/" . $value : null;
     }
 }
